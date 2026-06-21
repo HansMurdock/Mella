@@ -134,7 +134,7 @@ section{position:relative;z-index:2}
 .lightbox-close{position:absolute;top:1.2rem;right:1.5rem;font-size:2rem;color:rgba(255,255,255,.7);cursor:pointer;line-height:1;transition:color .2s;background:none;border:none}
 .lightbox-close:hover{color:#fff}
 
-/* ── GAME ── */
+/* ── GAME TANGKAP HATI ── */
 .game-section{padding:6rem 2rem;background:linear-gradient(160deg,#1a0510 0%,#3a0a1e 100%);text-align:center;overflow:hidden}
 .game-arena{position:relative;width:100%;max-width:520px;height:380px;margin:2.5rem auto;border:1.5px solid rgba(255,255,255,.1);border-radius:24px;overflow:hidden;background:rgba(255,255,255,.03);cursor:crosshair}
 .falling-heart{position:absolute;font-size:2rem;cursor:pointer;animation:drop linear forwards;user-select:none;filter:drop-shadow(0 0 6px rgba(255,150,150,.6));transition:transform .1s}
@@ -150,28 +150,27 @@ section{position:relative;z-index:2}
 .game-result-score{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:900;color:var(--gold-lt)}
 .game-result-msg{font-family:'Dancing Script',cursive;font-size:1.3rem;color:rgba(255,255,255,.85);max-width:320px;line-height:1.5}
 
-/* ── REASONS ── */
-.reasons-section{padding:6rem 2rem;background:linear-gradient(180deg,#fff0f4 0%,var(--cream) 100%);text-align:center}
-.reasons-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;max-width:980px;margin:3rem auto 0}
-.reason-card{background:#fff;border:1px solid rgba(181,57,90,.1);border-radius:20px;padding:2rem 1.5rem;text-align:left;transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden}
-.reason-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--rose),var(--gold));opacity:0;transition:opacity .3s}
-.reason-card:hover{transform:translateY(-6px);box-shadow:0 16px 48px rgba(181,57,90,.15)}
-.reason-card:hover::before{opacity:1}
-.reason-num{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:900;font-style:italic;color:var(--blush);line-height:1;margin-bottom:.5rem}
-.reason-title{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--rose-dark);margin-bottom:.5rem}
-.reason-text{font-size:.9rem;line-height:1.7;color:var(--muted)}
-
-/* ── LETTER ── */
-.letter-section{padding:7rem 2rem;background:linear-gradient(160deg,var(--rose-dark) 0%,#3a0a1e 100%);text-align:center;position:relative;overflow:hidden}
-.letter-section::before{content:'\201C';position:absolute;top:-3rem;left:3rem;font-family:'Playfair Display',serif;font-size:22rem;color:rgba(255,255,255,.03);line-height:1;pointer-events:none}
-.letter-box{max-width:680px;margin:0 auto;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:clamp(2rem,5vw,4rem);backdrop-filter:blur(10px);position:relative}
-.letter-box::before,.letter-box::after{content:'';position:absolute;width:30px;height:30px;border-color:var(--gold);border-style:solid;opacity:.5}
-.letter-box::before{top:16px;left:16px;border-width:2px 0 0 2px}
-.letter-box::after{bottom:16px;right:16px;border-width:0 2px 2px 0}
-.letter-greeting{font-family:'Dancing Script',cursive;font-size:1.4rem;color:var(--gold-lt);margin-bottom:1.5rem}
-.letter-body{font-family:'Lora',serif;font-size:clamp(.95rem,2.2vw,1.1rem);line-height:2;color:rgba(255,255,255,.85);text-align:left}
-.letter-body p+p{margin-top:1.2rem}
-.letter-sign{font-family:'Dancing Script',cursive;font-size:1.6rem;color:var(--gold-lt);margin-top:2rem;text-align:right}
+/* ── GAME KARTU MULTIPLAYER ── */
+.card-game-section{padding:6rem 2rem;background:var(--cream);text-align:center;position:relative;overflow:hidden;}
+.cg-header{margin-bottom: 2rem;}
+.cg-status{display:inline-block; background:linear-gradient(135deg, var(--rose-dark), var(--rose)); color:#fff; padding:0.5rem 1.5rem; border-radius:30px; font-family:'Playfair Display',serif; font-size:1.2rem; font-weight:700; letter-spacing:0.05em; box-shadow:0 4px 15px rgba(181,57,90,0.3); transition: all 0.3s; margin-bottom: 1rem;}
+.cg-status.bunda { background:linear-gradient(135deg, #F2C1CE, #B5395A); color:#fff;}
+.cg-instruction{font-family:'Lora',serif; font-size:0.95rem; color:var(--muted); margin-bottom:2rem;}
+.card-scene{perspective:1000px; width:100%; max-width:300px; height:420px; margin:0 auto; position:relative; cursor:pointer;}
+.cg-card{width:100%; height:100%; position:relative; transition:transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275); transform-style:preserve-3d;}
+.cg-card.is-flipped{transform:rotateY(180deg);}
+.cg-face{position:absolute; width:100%; height:100%; backface-visibility:hidden; -webkit-backface-visibility:hidden; border-radius:20px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:2rem; box-shadow:0 15px 35px rgba(0,0,0,0.1); border:2px solid;}
+.cg-face-front{background:linear-gradient(135deg, #3a0a1e, var(--rose-dark)); border-color:var(--gold); color:var(--gold-lt);}
+.cg-face-front::before{content:'✦'; position:absolute; top:20px; left:20px; font-size:1.5rem; opacity:0.5;}
+.cg-face-front::after{content:'✦'; position:absolute; bottom:20px; right:20px; font-size:1.5rem; opacity:0.5;}
+.cg-logo{font-family:'Dancing Script',cursive; font-size:3rem; line-height:1; margin-bottom:1rem;}
+.cg-tap-hint{font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:rgba(255,255,255,0.6); margin-top:1.5rem; animation:pulse 2s infinite;}
+.cg-face-back{background:#fff; border-color:var(--rose); transform:rotateY(180deg); color:var(--ink); text-align:center;}
+.cg-target-label{font-family:'Playfair Display',serif; font-size:0.9rem; font-weight:700; color:var(--rose-dark); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:1.5rem; border-bottom:1px solid var(--blush); padding-bottom:0.5rem; width:100%;}
+.cg-question{font-family:'Dancing Script',cursive; font-size:1.6rem; color:var(--ink); line-height:1.5; flex-grow:1; display:flex; align-items:center; justify-content:center;}
+.cg-action-btn{margin-top:1.5rem; background:none; border:1.5px solid var(--rose); color:var(--rose); font-family:'Lora',serif; font-size:0.9rem; padding:0.6rem 1.5rem; border-radius:30px; cursor:pointer; transition:all 0.2s; font-weight:600;}
+.cg-action-btn:hover{background:var(--rose); color:#fff;}
+.cg-particles{position:absolute; width:100%; height:100%; pointer-events:none; z-index:-1;}
 
 /* ── FORTUNE ── */
 .fortune-section{padding:5rem 2rem;background:var(--cream);text-align:center}
@@ -195,6 +194,29 @@ section{position:relative;z-index:2}
 .feature-text .section-label,.feature-text .section-title{text-align:left}
 .feature-text .gold-bar{margin:1.2rem 0}
 .feature-body{font-size:1rem;line-height:1.9;color:var(--muted);margin-top:1rem}
+
+/* ── REASONS ── */
+.reasons-section{padding:6rem 2rem;background:linear-gradient(180deg,#fff0f4 0%,var(--cream) 100%);text-align:center}
+.reasons-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;max-width:980px;margin:3rem auto 0}
+.reason-card{background:#fff;border:1px solid rgba(181,57,90,.1);border-radius:20px;padding:2rem 1.5rem;text-align:left;transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.reason-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--rose),var(--gold));opacity:0;transition:opacity .3s}
+.reason-card:hover{transform:translateY(-6px);box-shadow:0 16px 48px rgba(181,57,90,.15)}
+.reason-card:hover::before{opacity:1}
+.reason-num{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:900;font-style:italic;color:var(--blush);line-height:1;margin-bottom:.5rem}
+.reason-title{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--rose-dark);margin-bottom:.5rem}
+.reason-text{font-size:.9rem;line-height:1.7;color:var(--muted)}
+
+/* ── LETTER ── */
+.letter-section{padding:7rem 2rem;background:linear-gradient(160deg,var(--rose-dark) 0%,#3a0a1e 100%);text-align:center;position:relative;overflow:hidden}
+.letter-section::before{content:'\201C';position:absolute;top:-3rem;left:3rem;font-family:'Playfair Display',serif;font-size:22rem;color:rgba(255,255,255,.03);line-height:1;pointer-events:none}
+.letter-box{max-width:680px;margin:0 auto;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:clamp(2rem,5vw,4rem);backdrop-filter:blur(10px);position:relative}
+.letter-box::before,.letter-box::after{content:'';position:absolute;width:30px;height:30px;border-color:var(--gold);border-style:solid;opacity:.5}
+.letter-box::before{top:16px;left:16px;border-width:2px 0 0 2px}
+.letter-box::after{bottom:16px;right:16px;border-width:0 2px 2px 0}
+.letter-greeting{font-family:'Dancing Script',cursive;font-size:1.4rem;color:var(--gold-lt);margin-bottom:1.5rem}
+.letter-body{font-family:'Lora',serif;font-size:clamp(.95rem,2.2vw,1.1rem);line-height:2;color:rgba(255,255,255,.85);text-align:left}
+.letter-body p+p{margin-top:1.2rem}
+.letter-sign{font-family:'Dancing Script',cursive;font-size:1.6rem;color:var(--gold-lt);margin-top:2rem;text-align:right}
 
 /* ── FOOTER ── */
 footer{background:#1a0510;padding:4rem 2rem;text-align:center}
@@ -343,7 +365,7 @@ footer{background:#1a0510;padding:4rem 2rem;text-align:center}
   </div>
 </section>
 
-<!-- ═══════ GAME ═══════ -->
+<!-- ═══════ GAME TANGKAP HATI ═══════ -->
 <section class="game-section" id="game">
   <span class="section-label reveal" style="color:var(--gold-lt)">— mini game spesial —</span>
   <h2 class="section-title reveal" style="color:#fff">Tangkap <em style="color:var(--gold-lt)">Hatiku!</em></h2>
@@ -366,6 +388,37 @@ footer{background:#1a0510;padding:4rem 2rem;text-align:center}
       <div class="game-result-score" id="finalScore">0</div>
       <div class="game-result-msg" id="finalMsg"></div>
       <button class="game-start-btn" id="gameRestartBtn" style="margin-top:1rem;font-size:1.1rem">Main Lagi! 💕</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ GAME KARTU MULTIPLAYER ═══════ -->
+<section class="card-game-section" id="cardGame">
+  <div class="cg-header reveal">
+    <span class="section-label">— Truth or Sweet —</span>
+    <h2 class="section-title">Kartu Kejutan <em>Cinta</em></h2>
+    <div class="gold-bar"></div>
+    <p class="cg-instruction">Mainkan berdua secara bergantian di layar yang sama.<br>Yang membuka kartu akan menanyakan pertanyaan di dalamnya kepada pasangannya!</p>
+    
+    <div class="cg-status" id="cgTurnBadge">
+      Giliran Papah Buka Kartu
+    </div>
+  </div>
+
+  <div class="card-scene reveal">
+    <div class="cg-card" id="cgCard">
+      <!-- FRONT OF CARD -->
+      <div class="cg-face cg-face-front" id="cgFrontFace">
+        <div class="cg-logo">Kartu<br>Cinta</div>
+        <p class="cg-tap-hint">✦ Tekan untuk membuka ✦</p>
+      </div>
+      
+      <!-- BACK OF CARD -->
+      <div class="cg-face cg-face-back">
+        <div class="cg-target-label" id="cgTargetLabel">Bunda harus jawab:</div>
+        <div class="cg-question" id="cgQuestionText">Memuat pertanyaan...</div>
+        <button class="cg-action-btn" id="cgNextTurnBtn" style="display:none;">Selesai Dijawab & Ganti Giliran</button>
+      </div>
     </div>
   </div>
 </section>
@@ -491,12 +544,12 @@ function spawnClickHearts(x,y,count=5){
   cursor.classList.add('pop');setTimeout(()=>cursor.classList.remove('pop'),300);
 }
 document.addEventListener('click',e=>{
-  if(e.target.closest('.love-fab-btn,.game-arena,.lightbox,.meter-heart-btn,.msg-refresh,.fortune-btn,.game-start-btn,.game-restart-btn,.gallery-item,.easter-close'))return;
+  if(e.target.closest('.love-fab-btn,.game-arena,.lightbox,.meter-heart-btn,.msg-refresh,.fortune-btn,.game-start-btn,.game-restart-btn,.gallery-item,.easter-close,.card-scene'))return;
   spawnClickHearts(e.clientX,e.clientY,6);
 });
 document.addEventListener('touchstart',e=>{
   const t=e.touches[0];
-  if(e.target.closest('.love-fab-btn,.game-arena,.meter-heart-btn'))return;
+  if(e.target.closest('.love-fab-btn,.game-arena,.meter-heart-btn,.card-scene'))return;
   spawnClickHearts(t.clientX,t.clientY,4);
 },{passive:true});
 
@@ -573,6 +626,145 @@ document.getElementById('msgRefresh').addEventListener('click',e=>{
   dailyMsgEl.classList.add('fade');
   setTimeout(()=>{dailyMsgEl.textContent=getNewMsg();dailyMsgEl.classList.remove('fade')},300);
   spawnClickHearts(e.clientX,e.clientY,4);
+});
+
+/* ════════════════════════════════════════
+   GAME KARTU MULTIPLAYER (PASS & PLAY)
+════════════════════════════════════════ */
+const cardQuestions = [
+  // --- ROMANTIS BRUTAL ---
+  "Kalau aku hilang ingatan, apa satu hal yang bakal kamu lakuin buat bikin aku jatuh cinta lagi sama kamu?",
+  "Pernah nggak kepikiran pengen nyium aku pas kita lagi di tempat umum, tapi kamu tahan? Kapan tuh?",
+  "Apa satu hal kecil yang sering aku lakuin, tapi diem-diem bikin kamu melting sampai rasanya mau pingsan?",
+  "Kapan momen pertama kali kamu bener-bener ngerasa 'Anjir, aku nggak bisa hidup tanpa dia'?",
+  "Jujur, seberapa sering kamu mikirin aku pas lagi sendirian di kamar sebelum tidur?",
+  "Pegang tanganku, tatap mataku, dan kasih tau 3 alasan kenapa kamu milih aku dibanding miliaran orang lain di dunia ini.",
+  "Bagian tubuh atau wajahku mana yang paling sering kamu perhatiin diam-diam kalau kita lagi berdua?",
+  "Kalau besok kiamat, apa hal terakhir yang pengen banget kita lakuin berdua?",
+  "Ceritain dong, detik-detik persisnya pas kamu sadar kalau kamu udah jatuh cinta sedalam ini sama aku.",
+  "Kalau kamu cuma punya waktu satu menit buat ngomong sama aku sebelum kita kepisah selamanya, apa yang bakal kamu bilang?",
+  "Apa satu hal yang sering aku pakai atau aku lakuin yang selalu berhasil bikin jantung kamu deg-degan nggak karuan?",
+  "Sebutkan satu lagu yang kalau kamu dengerin, bayangannya selalu langsung tertuju ke aku, dan bagian mana liriknya yang paling aku banget?",
+  "Pas pertama kali kita jadian, apa hal yang paling bikin kamu bangga bisa pamerin aku ke dunia?",
+  "Kalau cinta kita ini sebuah buku, kira-kira kalimat pertama di halaman awalnya bakal tertulis seperti apa?",
+  "Tatap aku sekarang, dan deskripsikan perasaanku ke kamu lewat tatapan mataku.",
+
+  // --- CURIGA & PLAYFUL ---
+  "Ngaku deh, siapa orang terakhir yang kamu stalk di Instagram selain aku?",
+  "Coba buka HP-mu sekarang, tunjukin chat ke-3 dari atas! Kalau nggak berani, traktir makanan!",
+  "Jujur, kapan terakhir kali kamu ngerasa cemburu buta sama aku tapi gengsi buat ngomong?",
+  "Pernah nggak kamu cemburu sama salah satu temenku, tapi kamu pura-pura biasa aja? Siapa orangnya?",
+  "Kalau HP-ku nggak dikunci selama 24 jam dan aku kasih ke kamu, aplikasi apa yang bakal pertama kali kamu cek?",
+  "Kalau ada cewek atau cowok cakep banget ngajak kamu kenalan pas aku lagi ke toilet, apa yang ada di pikiranmu detik itu?",
+  "Sebutkan nama satu orang dari masa lalumu yang sempat bikin kamu mikir, 'kayaknya kalau dulu sama dia seru juga ya'. Harus dijawab!",
+  "Coba jujur, pernah nggak kamu bohong kecil ke aku buat ngehindari keributan? Soal apa tuh?",
+  "Kalau aku tiba-tiba ngilang sehari tanpa kabar, skenario terburuk apa yang langsung muncul di otak kamu?",
+  "Menurut kamu, siapa temanku yang paling berpotensi bikin kamu cemburu dan kenapa?",
+  "Buka history pencarian YouTube atau Google kamu sekarang, bacain tiga pencarian paling atas!",
+  "Pernah nggak kamu sengaja lama bales chat aku cuma biar kelihatan sibuk atau gengsi?",
+  "Siapa orang yang paling sering kamu jadiin tempat curhat kalau kita lagi berantem?",
+  "Kalau kita lagi main game bareng terus kamu kalah terus-terusan, kamu bakal diem aja, ngambek, atau nyalahin koneksi?",
+  "Jujur, pernah nggak kamu pura-pura tidur pas aku lagi nelfon atau ngajak ngobrol karena kamu lagi males?",
+
+  // --- TERBUKA BANGET (DEEP & VULNERABLE) ---
+  "Apa satu rasa insecure terbesar kamu dalam hubungan kita yang belum pernah kamu ceritain ke aku?",
+  "Menurut kamu, apa sifat jelekku yang pelan-pelan harus aku ubah demi kebaikan hubungan kita?",
+  "Kapan terakhir kali kamu hampir nangis atau beneran nangis gara-gara mikirin hubungan kita?",
+  "Kalau kita lagi berantem hebat, apa satu kalimat dari aku yang bakal langsung bikin kamu luluh lagi?",
+  "Apa ketakutan terbesarmu kalau suatu saat nanti kita nikah dan tinggal satu atap?",
+  "Apa rahasia terbesar kamu yang sampai detik ini belum berani kamu ceritain ke aku? Sekarang waktunya!",
+  "Pilih salah satu: Kehilangan semua memori tentang kita ATAU aku yang lupa semua tentang kamu? Kenapa?",
+  "Di momen apa kamu ngerasa paling jauh dan nggak terkoneksi sama aku, dan gimana cara memperbaikinya?",
+  "Kalau kamu bisa mengulang satu hari dalam hubungan kita buat diperbaiki, hari apa yang bakal kamu pilih?",
+  "Apa satu hal yang selalu kamu harapkan aku sadari sendiri, tanpa harus kamu minta atau kasih tahu?",
+  "Pernah nggak kamu merasa lelah banget sama hubungan ini, tapi kamu memilih untuk bertahan? Apa alasan kamu bertahan?",
+  "Menurut kamu, apa hal yang paling sering bikin kita salah paham dan gimana cara kita biar nggak ngulangin itu lagi?",
+  "Kalau suatu hari nanti aku kehilangan arah hidup dan impianku, apa yang bakal kamu lakuin buat narik aku bangkit lagi?",
+  "Luka batin masa lalu mana yang paling takut kamu bawa masuk ke dalam hubungan kita sekarang?",
+  "Pertanyaan tersulit: Apakah aku sudah menjadi pasangan seperti yang kamu butuhkan selama ini?",
+
+  // --- LUCU & RANDOM ---
+  "Kalau aku tiba-tiba berubah jadi kecoa terbang, kamu bakal mukul aku pake sapu atau tetep disayang?",
+  "Coba peragain gaya andalanku kalau lagi ngambek atau sok cuek!",
+  "Kalau kamu harus deskripsiin aku pakai 3 kata pas lagi marah, apa aja? Hati-hati jawabnya ya.",
+  "Siapa di antara kita yang paling mungkin ketangkep polisi duluan, dan kira-kira gara-gara kasus apa?",
+  "Pernah nggak ada momen kamu ngerasa ilfeel sesaat sama aku? Ayo jujur!",
+  "Gombalin aku se-cringe mungkin sampai aku salting brutal sekarang juga!",
+  "Tatap mataku selama 15 detik tanpa ketawa atau kedip! Yang gagal duluan harus nurutin 1 permintaan!",
+  "Coba gombalin aku pakai istilah coding, error system, atau database yang paling absurd dan romantis.",
+  "Kalau hidup kita dijadiin game RPG open world, peran kita masing-masing bakal jadi apa dan quest utamanya apa?",
+  "Kalau kamu cuma boleh makan satu jenis makanan seumur hidup, tapi makanan itu harus yang pernah aku masakin atau beliin buat kamu, kamu pilih apa?",
+  "Coba tiruin ekspresi muka aku pas lagi kepedesan makan seblak atau mie level dewa!",
+  "Kalau aku ngajak kamu lomba panahan, dan hadiah buat yang menang adalah menguasai remot TV selama sebulan, seberapa ambisius kamu bakal ngalahin aku?",
+  "Seandainya tiba-tiba ada zombie apocalypse, apakah kita bakal jadi pasangan badass yang survive, atau malah mati duluan gara-gara rebutan senjata?",
+  "Kalau kita berdua harus cosplay jadi karakter anime favorit kita, siapa yang paling cocok meranin beban tim?",
+  "Sebutkan satu hal paling absurd yang pernah kamu googling pas lagi gabut di tengah malam."
+];
+
+// State management (Player 1 = Papah, Player 2 = Bunda)
+let currentPlayer = 1; 
+let isCardFlipped = false;
+let currentQuestion = "";
+
+const cgCard = document.getElementById('cgCard');
+const cgTurnBadge = document.getElementById('cgTurnBadge');
+const cgTargetLabel = document.getElementById('cgTargetLabel');
+const cgQuestionText = document.getElementById('cgQuestionText');
+const cgNextTurnBtn = document.getElementById('cgNextTurnBtn');
+const cardScene = document.querySelector('.card-scene');
+
+function getCardQuestion() {
+  const r = Math.floor(Math.random() * cardQuestions.length);
+  return cardQuestions[r];
+}
+
+// Buka Kartu
+cardScene.addEventListener('click', (e) => {
+  if (isCardFlipped || e.target.id === 'cgNextTurnBtn') return;
+  
+  // Set pertanyaan dan target yang harus jawab
+  currentQuestion = getCardQuestion();
+  cgQuestionText.textContent = currentQuestion;
+  
+  if (currentPlayer === 1) {
+    cgTargetLabel.textContent = "Bunda harus jawab:";
+  } else {
+    cgTargetLabel.textContent = "Papah harus jawab:";
+  }
+
+  // Flip the card
+  cgCard.classList.add('is-flipped');
+  isCardFlipped = true;
+  
+  // Munculkan tombol next setelah animasi
+  setTimeout(() => {
+    cgNextTurnBtn.style.display = "inline-block";
+    spawnClickHearts(e.clientX, e.clientY, 8);
+    launchConfetti(20);
+  }, 800);
+});
+
+// Ganti Giliran
+cgNextTurnBtn.addEventListener('click', (e) => {
+  e.stopPropagation();
+  
+  // Tutup kartu
+  cgCard.classList.remove('is-flipped');
+  cgNextTurnBtn.style.display = "none";
+  isCardFlipped = false;
+  
+  // Ganti State Player
+  setTimeout(() => {
+    if (currentPlayer === 1) {
+      currentPlayer = 2;
+      cgTurnBadge.textContent = "Giliran Bunda Buka Kartu";
+      cgTurnBadge.classList.add("bunda");
+    } else {
+      currentPlayer = 1;
+      cgTurnBadge.textContent = "Giliran Papah Buka Kartu";
+      cgTurnBadge.classList.remove("bunda");
+    }
+  }, 400);
 });
 
 /* ════════════════════════════════════════
